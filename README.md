@@ -77,7 +77,7 @@ int main() {
 
 # OUTPUT
 
-
+![Output Screenshot](Screenshot%202026-12-02%20140645.png)
 
 # Result
 The back end of the compiler is implemented successfully, and the output is verified.
